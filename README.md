@@ -13,6 +13,21 @@ End-to-end mini data-to-insight pipeline built on the public **NYC Yellow Taxi**
 ## `/ask` Endpoint Screenshot
 <img width="1322" height="897" alt="image" src="https://github.com/user-attachments/assets/8b58a633-a8be-4ffd-87b1-698ca0dd1390" />
 
+## Architecture Diagram
+
+```mermaid
+flowchart LR
+    A[NYC Yellow Taxi Dataset<br/>Parquet] --> B[PySpark ETL Pipeline<br/>Clean, Transform & Aggregate]
+    B --> C[(Delta Lake<br/>gold_zone_kpis)]
+    C --> D[DuckDB<br/>SQL KPI Validation]
+    C --> E[Sentence-Transformers<br/>all-MiniLM-L6-v2 Embeddings]
+    E --> F[(Qdrant Vector DB<br/>Zone KPI Vectors + Metadata)]
+    U[User Query<br/>POST /ask] --> G[FastAPI RAG Service<br/>/health & /ask]
+    G <--> F
+    G <--> H[Ollama Local LLM<br/>qwen2.5:1.5b]
+    G --> R[Structured JSON Response<br/>Answer + Sources]
+```
+
 ## Setup & Execution
 
 ### 1. Create Virtual Environment & Install Dependencies
