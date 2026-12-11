@@ -10,6 +10,9 @@ End-to-end mini data-to-insight pipeline built on the public **NYC Yellow Taxi**
 - **Core Implementation (Independent):** Data ingestion, data cleaning/filtering, zone-level KPI calculations (`total_trips`, `overall_avg_fare`, `overall_avg_distance`, `total_revenue`), and DuckDB SQL query validation.
 - **AI-Assisted Implementation:** The Qdrant vector indexing and FastAPI + local Ollama (`/ask`) RAG integration were built with AI tool assistance to explore end-to-end natural-language querying.
 
+## `/ask` Endpoint Screenshot
+<img width="1322" height="897" alt="image" src="https://github.com/user-attachments/assets/8b58a633-a8be-4ffd-87b1-698ca0dd1390" />
+
 ## Setup & Execution
 
 ### 1. Create Virtual Environment & Install Dependencies
@@ -39,9 +42,5 @@ curl -s -X POST "[http://127.0.0.1:8000/ask](http://127.0.0.1:8000/ask)" \
       "overall_avg_distance": 5.17,  
       "total_revenue": 4860.04
     }
-
-## `/ask` Endpoint Screenshot
-<img width="1322" height="897" alt="image" src="https://github.com/user-attachments/assets/8b58a633-a8be-4ffd-87b1-698ca0dd1390" />
-
   ]
 }
