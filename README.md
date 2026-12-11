@@ -36,9 +36,8 @@ curl -s -X POST "[http://127.0.0.1:8000/ask](http://127.0.0.1:8000/ask)" \
       "PULocationID": 1,
       "total_trips": 49,
       "overall_avg_fare": 93.25,
-      "overall_avg_distance": 5.17,
+      "overall_avg_distance": 5.17,  
       "total_revenue": 4860.04
     }
   ]
 }
-eof
