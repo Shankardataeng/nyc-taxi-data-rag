@@ -39,5 +39,9 @@ curl -s -X POST "[http://127.0.0.1:8000/ask](http://127.0.0.1:8000/ask)" \
       "overall_avg_distance": 5.17,  
       "total_revenue": 4860.04
     }
+
+## `/ask` Endpoint Screenshot
+<img width="1322" height="897" alt="image" src="https://github.com/user-attachments/assets/8b58a633-a8be-4ffd-87b1-698ca0dd1390" />
+
   ]
 }
