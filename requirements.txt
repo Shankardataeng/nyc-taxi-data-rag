@@ -1,0 +1,15 @@
+pyspark==3.5.3
+delta-spark==3.21
+cat << 'EOF' > requirements.txt
+pyspark==3.5.3
+delta-spark==3.2.1
+
+duckdb
+great-expectations
+qdrant-client
+sentence-transformers
+fastapi
+uvicorn
+requests
+pandas
+pyarrow
